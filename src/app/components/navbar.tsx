@@ -24,24 +24,21 @@ export default function Navbar() {
     <li key={navItem.link} className="flex">
       <Link
         href={navItem.link}
-        className="p-1 flex items-center transition w-20 justify-center 
-        hover:scale-110 hover:text-black hover:bg-white
-        active:scale-110 active:text-black active:bg-white
-        focus-visible:scale-110 focus-visible:text-black focus-visible:bg-white"
+        className="flex w-20 items-center justify-center p-1 transition hover:scale-110 hover:bg-white hover:text-black focus-visible:scale-110 focus-visible:bg-white focus-visible:text-black active:scale-110 active:bg-white active:text-black"
       >
         {navItem.name}
       </Link>
     </li>
   ));
   return (
-    <nav className="flex bg-black text-white w-screen justify-between h-15">
+    <nav className="flex w-screen flex-col justify-between bg-black text-white sm:h-15 sm:flex-row">
       <Link
         href="/"
-        className="self-center justify-start px-5 font-bold text-xl"
+        className="justify-start self-center px-5 text-xl font-bold"
       >
         Steven
       </Link>
-      <ul className="flex">{listDirectory}</ul>
+      <ul className="flex justify-center">{listDirectory}</ul>
     </nav>
   );
 }

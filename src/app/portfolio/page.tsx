@@ -70,24 +70,24 @@ const projects: Project[] = [
 export default function Portfolio() {
   return (
     <main className="flex flex-col">
-      <h1 className="font-bold text-3xl self-center m-3">Projects</h1>
-      <hr className="self-center w-3/5 border-t-3 border-black" />
-      <div className="grid sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-5 m-5">
+      <h1 className="m-3 self-center text-3xl font-bold">Projects</h1>
+      <hr className="w-3/5 self-center border-t-3 border-black" />
+      <div className="m-5 grid gap-5 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4">
         {projects.map((proj) => (
           <article
             key={proj.title}
-            className="flex flex-col items-center bg-white border-2 rounded-xl"
+            className="flex flex-col items-center rounded-xl border-2 bg-white"
           >
-            <a href={proj.link} className="w-full h-48" target="_blank">
+            <a href={proj.link} className="h-48 w-full" target="_blank">
               <Image
                 src={proj.imageSrc}
                 width={proj.width}
                 height={proj.height}
                 alt={proj.imageAlt}
-                className="w-full h-full object-contain p-4"
+                className="h-full w-full object-contain p-4"
               />
             </a>
-            <h2 className="font-bold text-center mx-5">{proj.title}</h2>
+            <h2 className="mx-5 text-center font-bold">{proj.title}</h2>
             <div className="m-5">{proj.desc}</div>
           </article>
         ))}
