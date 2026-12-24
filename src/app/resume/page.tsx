@@ -1,5 +1,7 @@
 import { ReactNode } from "react";
 
+export const metadata = { title: "Resume" };
+
 type ResumeSection = {
   sectionTitle: string;
   resumeEntry: ResumeEntry[];
@@ -74,6 +76,26 @@ const entries: ResumeSection[] = [
           </p>
         ),
       },
+      {
+        id: 6,
+        organization: "Public Transportation: LA vs SF",
+        desc: (
+          <p>
+            A data analysis and visualization project about public transport.
+            Built in Observable Notebook with TypeScript, using VegaLite for
+            data visualization. Raw CSV is cleaned up, then mapped to the
+            appropriate visual channels to help readers draw their own
+            conclusions.{" "}
+            <a
+              className="text-blue-600 "
+              href="https://observablehq.com/@kazerouni-calpoly/public-transportation-la-vs-sf"
+              target="_blank"
+            >
+              Linked here!
+            </a>
+          </p>
+        ),
+      },
     ],
   },
   {
@@ -85,7 +107,8 @@ const entries: ResumeSection[] = [
           <ul className="list-disc pl-5 list-outside">
             <li>Languages: C++, TypeScript, Python, HTML, CSS</li>
             <li>
-              Frameworks &amp; Tools: React, Node.js, MongoDB, Git, Observable, Tailwind
+              Frameworks &amp; Tools: React, Node.js, MongoDB, Git, Observable,
+              Tailwind
             </li>
             <li>Multimedia production (familiar with Adobe Suite)</li>
           </ul>
@@ -98,15 +121,15 @@ const entries: ResumeSection[] = [
 export default function Resume() {
   return (
     <div>
-      <main className="flex flex-col m-20 p-10 justify-center border-3 rounded-xl bg-white">
-        <div className="grid grid-cols-3">
-          <h1 className="font-bold text-3xl col-start-2 justify-self-center m-1">
+      <main className="flex flex-col m-4 md:m-20 p-10 justify-center border-3 rounded-xl bg-white">
+        <div className="grid md:grid-cols-3">
+          <h1 className="font-bold text-3xl md:col-start-2 justify-self-center m-1">
             Resume
           </h1>
           <a
             href="https://drive.google.com/file/d/1z9qZt2Ro2UuqS9HSeJ-PJqtrZ_BDXSmc/preview"
             target="_blank"
-            className="border rounded-xl p-2 place-content-end justify-self-end m-1 transition bg-gray-100
+            className="border rounded-xl p-2 place-content-end justify-self-center md:justify-self-end m-1 transition bg-gray-100
             hover:bg-gray-200 hover:scale-110"
           >
             Download Resume

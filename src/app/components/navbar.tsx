@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 
 const directory = [
   {
@@ -22,12 +21,13 @@ const directory = [
 
 export default function Navbar() {
   const listDirectory = directory.map((navItem) => (
-    <li key={navItem.link} className="flex flex-1 content-center bg-black">
+    <li key={navItem.link} className="flex">
       <Link
         href={navItem.link}
-        className="p-1 flex items-center transition w-20 justify-center shadow-white 
+        className="p-1 flex items-center transition w-20 justify-center 
         hover:scale-110 hover:text-black hover:bg-white
-        active:scale-110 active:text-black active:bg-white"
+        active:scale-110 active:text-black active:bg-white
+        focus-visible:scale-110 focus-visible:text-black focus-visible:bg-white"
       >
         {navItem.name}
       </Link>
@@ -35,17 +35,12 @@ export default function Navbar() {
   ));
   return (
     <nav className="flex bg-black text-white w-screen justify-between h-15">
-      <h1 className="self-center justify-start px-5">
-        <Link href="/">
-          <Image
-            src="https://cdn-icons-png.flaticon.com/512/6017/6017412.png"
-            width={20}
-            height={20}
-            alt="place-holder logo"
-            className="bg-white rounded-lg"
-          />
-        </Link>
-      </h1>
+      <Link
+        href="/"
+        className="self-center justify-start px-5 font-bold text-xl"
+      >
+        Steven
+      </Link>
       <ul className="flex">{listDirectory}</ul>
     </nav>
   );
