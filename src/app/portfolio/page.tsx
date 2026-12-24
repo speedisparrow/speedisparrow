@@ -62,11 +62,12 @@ const projects: Project[] = [
     imageSrc: "/LinkedIn_icon.webp",
     width: 200,
     height: 200,
-    imageAlt: "githu-icon",
+    imageAlt: "",
     title: "And More...",
     desc: "",
   },
 ];
+
 export default function Portfolio() {
   return (
     <main className="flex flex-col">

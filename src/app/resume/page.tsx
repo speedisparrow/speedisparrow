@@ -2,9 +2,9 @@ import { ReactNode } from "react";
 
 export const metadata = { title: "Resume" };
 
-type ResumeSection = {
+type ResumeSectionProps = {
   sectionTitle: string;
-  resumeEntry: ResumeEntry[];
+  resumeEntries: ResumeEntry[];
 };
 
 type ResumeEntry = {
@@ -15,10 +15,10 @@ type ResumeEntry = {
   desc: ReactNode;
 };
 
-const entries: ResumeSection[] = [
+const entries: ResumeSectionProps[] = [
   {
     sectionTitle: "Education",
-    resumeEntry: [
+    resumeEntries: [
       {
         id: 1,
         organization: "Cal Poly",
@@ -34,7 +34,7 @@ const entries: ResumeSection[] = [
   },
   {
     sectionTitle: "Experience",
-    resumeEntry: [
+    resumeEntries: [
       {
         id: 2,
         organization: "Hack4Impact",
@@ -56,7 +56,7 @@ const entries: ResumeSection[] = [
   },
   {
     sectionTitle: "Projects",
-    resumeEntry: [
+    resumeEntries: [
       {
         id: 4,
         organization: "This Website!",
@@ -100,7 +100,7 @@ const entries: ResumeSection[] = [
   },
   {
     sectionTitle: "Skills",
-    resumeEntry: [
+    resumeEntries: [
       {
         id: 5,
         desc: (
@@ -118,11 +118,11 @@ const entries: ResumeSection[] = [
   },
 ];
 
-function ResumeProps({ sectionTitle, resumeEntry }: ResumeSection) {
+function ResumeSection({ sectionTitle, resumeEntries }: ResumeSectionProps) {
   return (
     <section>
       <h2 className="text-2xl underline">{sectionTitle}</h2>
-      {resumeEntry.map((subSection) => (
+      {resumeEntries.map((subSection) => (
         <div key={subSection.id}>
           <h3 className="mt-2 mb-0.5 text-xl font-bold">
             {subSection.organization}
@@ -155,7 +155,7 @@ export default function Resume() {
           </a>
         </div>
         {entries.map((section) => (
-          <ResumeProps key={section.sectionTitle} {...section} />
+          <ResumeSection key={section.sectionTitle} {...section} />
         ))}
       </main>
     </div>

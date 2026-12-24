@@ -2,14 +2,14 @@ import Image from "next/image";
 
 export const metadata = { title: "Contact" };
 
-type contactLinkProp = {
+type ContactLinkProp = {
   label: string;
   href: string;
   imageSrc: string;
   background: string;
 };
 
-const contactLinks: contactLinkProp[] = [
+const contactLinks: ContactLinkProp[] = [
   {
     label: "Instagram",
     href: "https://www.instagram.com/speedisparrow/",
@@ -30,7 +30,7 @@ const contactLinks: contactLinkProp[] = [
   },
 ];
 
-function ContactLink({ label, href, imageSrc, background }: contactLinkProp) {
+function ContactLink({ label, href, imageSrc, background }: ContactLinkProp) {
   // spread each object into this function to return this as jsx
   return (
     <a
