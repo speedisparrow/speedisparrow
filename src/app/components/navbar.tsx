@@ -25,9 +25,9 @@ export default function Navbar() {
       <Link
         href={navItem.link}
         className="flex w-20 items-center justify-center p-1 transition 
-        sm:hover:scale-110 hover:bg-white hover:text-black 
-        sm:focus-visible:scale-110 focus-visible:bg-white focus-visible:text-black 
-        sm:active:scale-110 active:bg-white active:text-black"
+        hover:bg-white hover:text-black focus-visible:bg-white 
+        focus-visible:text-black active:bg-white active:text-black 
+        sm:hover:scale-110 sm:focus-visible:scale-110 sm:active:scale-110"
       >
         {navItem.name}
       </Link>

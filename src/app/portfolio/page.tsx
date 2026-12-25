@@ -58,20 +58,12 @@ const projects: Project[] = [
       </p>
     ),
   },
-  {
-    imageSrc: "/LinkedIn_icon.webp",
-    width: 200,
-    height: 200,
-    imageAlt: "",
-    title: "And More...",
-    desc: "",
-  },
 ];
 
 export default function Portfolio() {
   return (
     <main className="flex flex-col">
-      <h1 className="m-3 self-center text-3xl font-bold">Projects</h1>
+      <h1 className="mt-10 mb-3 text-center text-3xl font-bold">Projects</h1>
       <hr className="w-3/5 self-center border-t-3 border-black" />
       <div className="m-5 grid gap-5 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4">
         {projects.map((proj) => (

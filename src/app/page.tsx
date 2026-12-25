@@ -3,8 +3,8 @@ import Image from "next/image";
 export default function Home() {
   return (
     <main>
-      <h1 className="text-center text-3xl font-bold md:m-10">About Me</h1>
-      <div className="m-4 flex flex-col justify-between minh-3/5 rounded-xl border-3 bg-white p-10 md:mx-20 md:flex-row">
+      <h1 className="m-10 text-center text-3xl font-bold">About Me</h1>
+      <div className="m-4 flex flex-col justify-between rounded-xl border-3 bg-white p-10 md:mx-20 md:flex-row">
         <div className="self-center p-5">
           <Image width={200} height={200} src="/profilePic.webp" alt="me" />
         </div>
